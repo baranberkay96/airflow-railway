@@ -1,5 +1,5 @@
 {
-  "name": "Apache Airflow 3 Data Pipelines",
+  "name": "Apache Airflow Data Pipelines",
   "description": "Schedule and monitor DAGs with Celery workers, Redis and Postgres.",
   "category": "Automation",
   "tags": [
@@ -760,5 +760,6 @@
   },
   "buckets": [
     "Bucket"
-  ]
+  ],
+  "idSeed": "Apache Airflow 3 Data Pipelines"
 }

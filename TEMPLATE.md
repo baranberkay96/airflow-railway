@@ -1,8 +1,8 @@
-# Apache Airflow 3 Data Pipelines — composer spec
+# Apache Airflow Data Pipelines — composer spec
 
 | Field | Value |
 |---|---|
-| Listing name | **Apache Airflow 3 Data Pipelines** (version label `3` = Airflow major; already part of the LISTINGS.md name, so unchanged) |
+| Listing name | **Apache Airflow Data Pipelines** (version label `3` = Airflow major; already part of the LISTINGS.md name, so unchanged) |
 | Description | Schedule and monitor DAGs with Celery workers, Redis and Postgres. (82 chars, unchanged) |
 | Category | Automation |
 | Tags | airflow, data-pipelines, etl, orchestration, celery, python |
